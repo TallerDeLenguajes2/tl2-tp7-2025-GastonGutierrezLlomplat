@@ -749,26 +749,24 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\Alumno\\.nuget\\packages\\": {}
+    "C:\\Users\\Pc\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Alumno\\Desktop\\tl2-tp7-2025-GastonGutierrezLlomplat\\tl2-tp7-2025-GastonGutierrezLlomplat.csproj",
+      "projectUniqueName": "C:\\Users\\Pc\\Desktop\\Facultad\\TALLER II\\tl2-tp7-2025-GastonGutierrezLlomplat\\tl2-tp7-2025-GastonGutierrezLlomplat.csproj",
       "projectName": "tl2-tp7-2025-GastonGutierrezLlomplat",
-      "projectPath": "C:\\Users\\Alumno\\Desktop\\tl2-tp7-2025-GastonGutierrezLlomplat\\tl2-tp7-2025-GastonGutierrezLlomplat.csproj",
-      "packagesPath": "C:\\Users\\Alumno\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Alumno\\Desktop\\tl2-tp7-2025-GastonGutierrezLlomplat\\obj\\",
+      "projectPath": "C:\\Users\\Pc\\Desktop\\Facultad\\TALLER II\\tl2-tp7-2025-GastonGutierrezLlomplat\\tl2-tp7-2025-GastonGutierrezLlomplat.csproj",
+      "packagesPath": "C:\\Users\\Pc\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Pc\\Desktop\\Facultad\\TALLER II\\tl2-tp7-2025-GastonGutierrezLlomplat\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
-        "C:\\Users\\Alumno\\AppData\\Roaming\\NuGet\\NuGet.Config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        "C:\\Users\\Pc\\AppData\\Roaming\\NuGet\\NuGet.Config"
       ],
       "originalTargetFrameworks": [
         "net8.0"
       ],
       "sources": {
-        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
@@ -786,7 +784,8 @@
         "enableAudit": "true",
         "auditLevel": "low",
         "auditMode": "direct"
-      }
+      },
+      "SdkAnalysisLevel": "9.0.300"
     },
     "frameworks": {
       "net8.0": {
@@ -820,7 +819,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.200/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.306/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

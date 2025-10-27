@@ -52,4 +52,69 @@ public class ProductoRepository
         }
         return listaProductos;
     }
+
+    public int Baja(int id)
+    {
+        int resultado;
+        using (var connection = new SqliteConnection(connectionString))
+        {
+            connection.Open();
+
+            string sql = "DELETE FROM Productos WHERE idProducto = @identificador";
+
+            using (var command = new SqliteCommand(sql, connection))
+            {
+                command.Parameters.AddWithValue("@identificador", id);
+                resultado = command.ExecuteNonQuery();
+            }
+
+        }
+        return resultado;
+    }
+
+    public int ModificarProducto(int id, Productos producto)
+    {
+        int resultado;
+        using (var connection = new SqliteConnection(connectionString))
+        {
+            connection.Open();
+
+            string sql = "UPDATE Productos SET Descripcion = @desc, Precio = @prec WHERE idProducto = @identificador";
+
+            using (var command = new SqliteCommand(sql, connection))
+            {
+                command.Parameters.AddWithValue("@identificador", id);
+                command.Parameters.AddWithValue("@desc", producto.descripcion);
+                command.Parameters.AddWithValue("@prec", producto.precio);
+                resultado = command.ExecuteNonQuery();
+            }
+        }
+        return resultado;
+    }
+
+    public Productos Detalles(int id)
+    {
+        Productos producto = new Productos();
+        using (var connection = new SqliteConnection(connectionString))
+        {
+            connection.Open();
+
+            string sql = "SELECT * FROM Productos WHERE idProducto = @identificador";
+
+            using (var command = new SqliteCommand(sql, connection))
+            {
+                command.Parameters.AddWithValue("@identificador", id);
+                using (var reader = command.ExecuteReader())
+                {
+                    if (reader.Read())
+                    {
+                        producto.descripcion = reader.GetString(reader.GetOrdinal("Descripcion"));
+                        producto.precio = reader.GetDecimal(reader.GetOrdinal("Precio"));
+                    }
+
+                }
+            }
+        }
+        return producto;
+    }
 }

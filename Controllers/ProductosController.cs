@@ -26,4 +26,46 @@ public class ProductosController : ControllerBase
         listProductos = productoRepository.GetAll();
         return Ok(listProductos);
     }
+
+    [HttpDelete("BajaProducto")]
+    public ActionResult<string> BajaProducto(int id)
+    {
+        int resultado = productoRepository.Baja(id);
+        if (resultado == 0)
+        {
+            return NotFound("No se encontró el producto");
+        }
+        else
+        {
+            return Ok("Producto dado de baja exitosamente");
+        }
+    }
+
+    [HttpPut("ModificarProducto")]
+    public ActionResult<string> ModificarProducto(int id, Productos producto)
+    {
+        int resultado = productoRepository.ModificarProducto(id, producto);
+        if (resultado == 0)
+        {
+            return NotFound("No se encontró el producto");
+        }
+        else
+        {
+            return Ok("Producto modificado exitosamente");
+        }
+    }
+
+    [HttpGet("Detalles")]
+    public ActionResult<Productos> Detalles(int id)
+    {
+        Productos producto = productoRepository.Detalles(id);
+        if (producto == null)
+        {
+            return NotFound("No se encontró el producto");
+        }
+        else
+        {
+            return Ok(producto);
+        }
+    }
 }
